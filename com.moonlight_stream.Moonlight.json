@@ -66,8 +66,7 @@
 				{
 					"type": "git",
 					"url": "https://github.com/libsdl-org/SDL.git",
-					"tag": "release-3.4.20",
-					"commit": "f00dc919ca35b9756316e86c4777392de442f9b2"
+					"commit": "cca130efe1988c8b6d7bf61609ff5b524566df4b"
 				}
 			]
 		},
@@ -84,7 +83,8 @@
 				{
 					"type": "git",
 					"url": "https://github.com/libsdl-org/sdl2-compat.git",
-					"commit": "bebc6eb01397497130ca58a1cb48c8bd141422f5"
+					"tag": "release-2.32.76",
+					"commit": "64c6be886c50a7ff5ba309464902ba1f8b6ac8e8"
 				}
 			]
 		},
@@ -118,8 +118,8 @@
 				{
 					"type": "git",
 					"url": "https://code.videolan.org/videolan/dav1d.git",
-					"tag": "1.5.4",
-					"commit": "54706fc6bc0cdecab7e9593974a4039cc038fca7"
+					"tag": "1.5.5",
+					"commit": "6c7bee685677fd997a431302be4fea8ea4017606"
 				}
 			]
 		},
@@ -164,8 +164,8 @@
 				{
 					"type": "git",
 					"url": "https://github.com/cgutman/FFmpeg.git",
-					"//": "branch: moonlight_9.0.2_r1",
-					"commit": "00899bea7fbfd93bca9eea399dcb9c7f2b78f938"
+					"//": "branch: moonlight_9.1_r1",
+					"commit": "61d78f7b4493634b164530816b6ce4c5f5ad20c6"
 				}
 			]
 		},
