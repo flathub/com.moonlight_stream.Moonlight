@@ -66,8 +66,7 @@
 				{
 					"type": "git",
 					"url": "https://github.com/libsdl-org/SDL.git",
-					"tag": "release-3.4.20",
-					"commit": "f00dc919ca35b9756316e86c4777392de442f9b2"
+					"commit": "cca130efe1988c8b6d7bf61609ff5b524566df4b"
 				}
 			]
 		},
