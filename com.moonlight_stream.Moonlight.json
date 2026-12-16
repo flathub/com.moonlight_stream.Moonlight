@@ -164,8 +164,8 @@
 				{
 					"type": "git",
 					"url": "https://github.com/cgutman/FFmpeg.git",
-					"//": "branch: moonlight_9.0.2_r1",
-					"commit": "00899bea7fbfd93bca9eea399dcb9c7f2b78f938"
+					"//": "branch: moonlight_9.1_r1",
+					"commit": "61d78f7b4493634b164530816b6ce4c5f5ad20c6"
 				}
 			]
 		},
