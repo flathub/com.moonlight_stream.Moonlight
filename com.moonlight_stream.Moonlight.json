@@ -83,7 +83,8 @@
 				{
 					"type": "git",
 					"url": "https://github.com/libsdl-org/sdl2-compat.git",
-					"commit": "bebc6eb01397497130ca58a1cb48c8bd141422f5"
+					"tag": "release-2.32.76",
+					"commit": "64c6be886c50a7ff5ba309464902ba1f8b6ac8e8"
 				}
 			]
 		},
