@@ -19,8 +19,7 @@
 		"--unset-env=LIBVA_DRIVER_NAME",
 		"--env=LIBVA_DRIVERS_PATH=",
 		"--unset-env=LIBVA_DRIVERS_PATH",
-		"--filesystem=xdg-run/gamescope-0",
-		"--filesystem=host-os:ro"
+		"--filesystem=xdg-run/gamescope-0"
 	],
 	"cleanup": [ "/include", "*.a", "/share/ffmpeg" ],
 	"modules": [
@@ -170,34 +169,6 @@
 			]
 		},
 		{
-			"name": "gamescope-wsi-x86_64",
-			"buildsystem": "simple",
-			"build-commands": [
-				"install -Dm755 VkLayer_FROG_gamescope_wsi.x86_64.json /app/share/vulkan/implicit_layer.d/VkLayer_FROG_gamescope_wsi.x86_64.json"
-			],
-			"only-arches": [ "x86_64" ],
-			"sources": [
-				{
-					"type": "file",
-					"path": "VkLayer_FROG_gamescope_wsi.x86_64.json"
-				}
-			]
-		},
-		{
-			"name": "gamescope-wsi-aarch64",
-			"buildsystem": "simple",
-			"build-commands": [
-				"install -Dm755 VkLayer_FROG_gamescope_wsi.aarch64.json /app/share/vulkan/implicit_layer.d/VkLayer_FROG_gamescope_wsi.aarch64.json"
-			],
-			"only-arches": [ "aarch64" ],
-			"sources": [
-				{
-					"type": "file",
-					"path": "VkLayer_FROG_gamescope_wsi.aarch64.json"
-				}
-			]
-		},
-		{
 			"name": "moonlight",
 			"buildsystem": "qmake",
 			"config-opts": [
@@ -211,6 +182,72 @@
 					"tag": "v6.2.0",
 					"commit": "de2467e433821664cdd2224aad8c89a625be1ad9"
 				}
+			]
+		},
+		{
+			"name": "vulkan-headers",
+			"buildsystem": "cmake-ninja",
+			"builddir": true,
+			"sources": [
+				{
+					"type": "git",
+					"url": "https://github.com/KhronosGroup/Vulkan-Headers.git",
+					"tag": "v1.4.335",
+					"commit": "2fa203425eb4af9dfc6b03f97ef72b0b5bcb8350"
+				}
+			],
+			"cleanup": [
+				"/include",
+				"/share/cmake",
+				"/share/vulkan/registry"
+			]
+		},
+		{
+			"name": "gamescope-wsi",
+			"buildsystem": "meson",
+			"config-opts": [
+				"-Denable_gamescope=false",
+				"-Denable_gamescope_wsi_layer=true",
+				"-Denable_openvr_support=false",
+				"-Denable_tests=false",
+				"-Denable_zenity=false",
+				"-Dpipewire=disabled"
+			],
+			"sources": [
+				{
+					"type": "git",
+					"url": "https://github.com/ValveSoftware/gamescope.git",
+					"tag": "3.17.1",
+					"commit": "1058731efb46f634d3cec0b354aa2d40ad85b5df",
+					"disable-submodules": true
+				},
+				{
+					"type": "git",
+					"url": "https://github.com/Joshua-Ashton/vkroots.git",
+					"commit": "20733b938267dcac60f6ac105dbb757f9cc8df9c",
+					"dest": "subprojects/vkroots"
+				},
+				{
+					"type": "git",
+					"url": "https://github.com/g-truc/glm.git",
+					"commit": "0af55ccecd98d4e5a8d1fad7de25ba429d60e863",
+					"dest": "subprojects/glm"
+				},
+				{
+					"type": "git",
+					"url": "https://github.com/nothings/stb.git",
+					"commit": "5736b15f7ea0ffb08dd38af21067c314d6a3aae9",
+					"dest": "subprojects/stb"
+				},
+				{
+					"type": "shell",
+					"commands": [
+						"meson subprojects packagefiles --apply"
+					]
+				}
+			],
+			"cleanup": [
+				"/share/gamescope"
 			]
 		}
 	]
