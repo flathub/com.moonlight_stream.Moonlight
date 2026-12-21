@@ -65,7 +65,7 @@
 				{
 					"type": "git",
 					"url": "https://github.com/libsdl-org/SDL.git",
-					"commit": "7aca04cd188fe37f3235d4ea7d2039b910f2621e"
+					"commit": "5bd067cf1f16f27db721d142d2fbb6fbcde85c78"
 				}
 			]
 		},
