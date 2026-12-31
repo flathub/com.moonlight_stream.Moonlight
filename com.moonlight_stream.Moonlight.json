@@ -1,7 +1,7 @@
 {
 	"app-id": "com.moonlight_stream.Moonlight",
 	"runtime": "org.kde.Platform",
-	"runtime-version": "6.11",
+	"runtime-version": "6.12",
 	"sdk": "org.kde.Sdk",
 	"command": "moonlight",
 	"rename-icon": "moonlight",
@@ -65,7 +65,7 @@
 				{
 					"type": "git",
 					"url": "https://github.com/libsdl-org/SDL.git",
-					"commit": "5bd067cf1f16f27db721d142d2fbb6fbcde85c78"
+					"commit": "46dc9eae28616e735615618964cedd261129f00c"
 				}
 			]
 		},
@@ -82,8 +82,7 @@
 				{
 					"type": "git",
 					"url": "https://github.com/libsdl-org/sdl2-compat.git",
-					"tag": "release-2.32.76",
-					"commit": "64c6be886c50a7ff5ba309464902ba1f8b6ac8e8"
+					"commit": "1cf270c1e5d154cf95d5b00563edd0cba0a56242"
 				}
 			]
 		},
@@ -117,8 +116,8 @@
 				{
 					"type": "git",
 					"url": "https://code.videolan.org/videolan/dav1d.git",
-					"tag": "1.5.5",
-					"commit": "6c7bee685677fd997a431302be4fea8ea4017606"
+					"tag": "1.6.0",
+					"commit": "fea5342874fecce9020b0580073962b1e4999b15"
 				}
 			]
 		},
