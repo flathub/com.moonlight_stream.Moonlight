@@ -116,8 +116,8 @@
 				{
 					"type": "git",
 					"url": "https://code.videolan.org/videolan/dav1d.git",
-					"tag": "1.5.5",
-					"commit": "6c7bee685677fd997a431302be4fea8ea4017606"
+					"tag": "1.6.0",
+					"commit": "fea5342874fecce9020b0580073962b1e4999b15"
 				}
 			]
 		},
